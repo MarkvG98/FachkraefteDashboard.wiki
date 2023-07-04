@@ -21,3 +21,11 @@ Problemlösungsansatz:
 Es werden nur Postleitzahlen zum Filtern genutzt, da diese im Schnitt den Ort genauer Angeben, als der Ort selber.
 Außerdem sind diese leichter zu Sortieren. -> eine Filterung auf den Ort kann im nachhinein geschehen. 
 
+
+Grafiken:
+
+Orte mit den meisten Jobs.
+Meistgesuchte Jobs.
+Arbeitgeber mit den meisten Angeboten.
+EIntrittsdatum in 2 Wochen.
+Veröffentlichung vor 2 Wochen
